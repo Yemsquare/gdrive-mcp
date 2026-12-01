@@ -1,0 +1,8 @@
+node_modules/
+dist/
+tokens.json
+.env
+*.log
+client_secret_81884141279-83fqu7uemljueiu28ip2f30f69jms03g.apps.googleusercontent.com.json
+FreeLLMAPI-Setup-0.16.56.exe
+
